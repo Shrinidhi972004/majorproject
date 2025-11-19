@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6366f1;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8b5cf6;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background Circle -->
+  <circle cx="50" cy="50" r="48" fill="url(#grad)" />
+  
+  <!-- Scale/Justice Icon -->
+  <g transform="translate(50, 50)">
+    <!-- Scale Base -->
+    <line x1="-25" y1="15" x2="25" y1="15" stroke="white" stroke-width="3" stroke-linecap="round"/>
+    
+    <!-- Scale Chain Left -->
+    <line x1="-15" y1="15" x2="-15" y1="5" stroke="white" stroke-width="2"/>
+    <line x1="-15" y1="5" x2="-20" y1="-5" stroke="white" stroke-width="2"/>
+    
+    <!-- Scale Chain Right -->
+    <line x1="15" y1="15" x2="15" y1="5" stroke="white" stroke-width="2"/>
+    <line x1="15" y1="5" x2="20" y1="-5" stroke="white" stroke-width="2"/>
+    
+    <!-- Scale Top -->
+    <line x1="-20" y1="-5" x2="20" y1="-5" stroke="white" stroke-width="3" stroke-linecap="round"/>
+    
+    <!-- Scale Pan Left -->
+    <ellipse cx="-15" cy="20" rx="8" ry="3" fill="white" opacity="0.9"/>
+    
+    <!-- Scale Pan Right -->
+    <ellipse cx="15" cy="20" rx="8" ry="3" fill="white" opacity="0.9"/>
+    
+    <!-- Shield Icon (for cybersecurity) -->
+    <path d="M 0 -25 L -12 -15 L -12 0 L 0 8 L 12 0 L 12 -15 Z" fill="white" opacity="0.8"/>
+    <path d="M 0 -20 L -8 -12 L -8 0 L 0 5 L 8 0 L 8 -12 Z" fill="url(#grad)"/>
+  </g>
+</svg>
+

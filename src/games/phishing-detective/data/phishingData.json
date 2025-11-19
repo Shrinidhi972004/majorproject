@@ -1,0 +1,615 @@
+{
+  "phishingTemplates": [
+    {
+      "id": "phishing-email-001",
+      "category": "email",
+      "difficulty": "easy",
+      "type": "urgent-verification",
+      "from": "security@paypa1.com",
+      "subject": "URGENT: Verify Your Account Now!!!",
+      "body": "Dear Customer,\n\nWe have detected unusual activity on your PayPal account. Your account will be suspended in 24 hours if you do not verify your information immediately.\n\nClick here to verify: https://paypa1-verify.com/login\n\nThis is an automated message. Please do not reply.\n\nPayPal Security Team",
+      "indicators": [
+        "Suspicious domain (paypa1.com instead of paypal.com)",
+        "Urgent language creating panic",
+        "Threat of account suspension",
+        "Suspicious link to non-official domain",
+        "Generic greeting 'Dear Customer'"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "phishing-email-002",
+      "category": "email",
+      "difficulty": "easy",
+      "type": "prize-winner",
+      "from": "noreply@arnazon.com",
+      "subject": "Congratulations! You've Won $10,000!",
+      "body": "Congratulations! You have been selected as a winner in our Amazon sweepstakes!\n\nYou have won $10,000 in cash!\n\nTo claim your prize, click here: http://arnazon-winner.com/claim\n\nYou must claim within 48 hours or the prize will be forfeited.\n\nAmazon Prize Department",
+      "indicators": [
+        "Typosquatting domain (arnazon.com instead of amazon.com)",
+        "Too good to be true offer",
+        "Urgent deadline pressure",
+        "HTTP instead of HTTPS link",
+        "Unrealistic prize amount"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "phishing-email-003",
+      "category": "email",
+      "difficulty": "easy",
+      "type": "password-reset",
+      "from": "support@rnicrosoft.com",
+      "subject": "Password Reset Request",
+      "body": "We received a request to reset your Microsoft account password.\n\nIf you did not make this request, please ignore this email.\n\nTo reset your password, click: https://rnicrosoft-account.com/reset\n\nMicrosoft Account Security",
+      "indicators": [
+        "Suspicious domain (rnicrosoft.com)",
+        "Unsolicited password reset",
+        "Link to non-Microsoft domain",
+        "Generic sender name"
+      ],
+      "severity": "medium"
+    },
+    {
+      "id": "phishing-email-004",
+      "category": "email",
+      "difficulty": "easy",
+      "type": "account-locked",
+      "from": "noreply@goog1e.com",
+      "subject": "Your Google Account Has Been Locked",
+      "body": "Your Google account has been temporarily locked due to suspicious activity.\n\nTo unlock your account, verify your identity:\nhttp://goog1e-account-unlock.com/verify\n\nGoogle Security Team",
+      "indicators": [
+        "Typosquatting (goog1e.com)",
+        "Account lock threat",
+        "HTTP link (not secure)",
+        "Urgent action required"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "phishing-email-005",
+      "category": "email",
+      "difficulty": "medium",
+      "type": "invoice-scam",
+      "from": "billing@apple-support-team.com",
+      "subject": "Invoice #INV-2024-7842 - Payment Required",
+      "body": "Dear Valued Customer,\n\nYour recent purchase has been processed. Please find your invoice attached.\n\nInvoice Amount: $299.99\nDue Date: Immediately\n\nIf you did not make this purchase, please verify your account:\nhttps://apple-support-team.com/verify\n\nApple Billing Department\n1 Infinite Loop, Cupertino, CA",
+      "indicators": [
+        "Suspicious subdomain (apple-support-team.com)",
+        "Fake invoice for purchase you didn't make",
+        "Urgent payment demand",
+        "Suspicious verification link",
+        "Attempts to look official with address"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "phishing-email-006",
+      "category": "email",
+      "difficulty": "medium",
+      "type": "shipping-notification",
+      "from": "noreply@fedex-delivery-service.net",
+      "subject": "Package Delivery Failed - Action Required",
+      "body": "Hello,\n\nWe attempted to deliver your package but were unable to complete the delivery.\n\nTracking Number: FX123456789\n\nPlease update your delivery information:\nhttp://fedex-delivery-service.net/update\n\nYou have 24 hours to update or the package will be returned.\n\nFedEx Delivery Services",
+      "indicators": [
+        "Suspicious domain (.net instead of .com)",
+        "Generic greeting",
+        "HTTP link (not secure)",
+        "Urgent deadline",
+        "No tracking number verification"
+      ],
+      "severity": "medium"
+    },
+    {
+      "id": "phishing-email-007",
+      "category": "email",
+      "difficulty": "hard",
+      "type": "ceo-fraud",
+      "from": "ceo@company-internal.com",
+      "subject": "Urgent Wire Transfer Required",
+      "body": "Hi,\n\nI need you to process an urgent wire transfer immediately. This is confidential and time-sensitive.\n\nAmount: $50,000\nRecipient: Account #987654321\nBank: International Trust Bank\n\nPlease complete this today. I'm in a meeting but will call you later to confirm.\n\nThanks,\nCEO",
+      "indicators": [
+        "Vague sender email",
+        "Urgent request for money transfer",
+        "Confidential/secrecy language",
+        "No proper verification",
+        "Generic signature"
+      ],
+      "severity": "critical"
+    },
+    {
+      "id": "phishing-email-008",
+      "category": "email",
+      "difficulty": "expert",
+      "type": "spear-phishing",
+      "from": "john.smith@company-partners.com",
+      "subject": "Re: Q4 Budget Review - Confidential",
+      "body": "Hi Sarah,\n\nFollowing up on our conversation about the Q4 budget review. I've attached the revised spreadsheet for your review.\n\nThe numbers look good, but I need your approval by end of day.\n\nLet me know if you have any questions.\n\nBest regards,\nJohn Smith\nFinance Director",
+      "indicators": [
+        "Spoofed sender name",
+        "Business context to seem legitimate",
+        "Mentions attachment (may contain malware)",
+        "Urgent deadline",
+        "Attempts to appear as internal communication"
+      ],
+      "severity": "critical"
+    },
+    {
+      "id": "phishing-website-001",
+      "category": "website",
+      "difficulty": "easy",
+      "type": "fake-login",
+      "url": "https://paypa1-login.com",
+      "title": "PayPal - Sign In",
+      "description": "Fake PayPal login page with typosquatting domain",
+      "screenshot": "Fake login form asking for email and password",
+      "indicators": [
+        "URL has typo (paypa1 instead of paypal)",
+        "No SSL certificate indicator",
+        "Asks for sensitive information",
+        "Poor design quality",
+        "Suspicious domain registration"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "phishing-website-002",
+      "category": "website",
+      "difficulty": "easy",
+      "type": "prize-claim",
+      "url": "http://arnazon-winner.com/claim",
+      "title": "Claim Your Prize - Amazon",
+      "description": "Fake prize claim page asking for personal information",
+      "screenshot": "Prize claim form requesting name, address, SSN",
+      "indicators": [
+        "HTTP instead of HTTPS",
+        "Asks for too much personal information",
+        "Too good to be true offer",
+        "Suspicious domain",
+        "No official Amazon branding"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "phishing-website-003",
+      "category": "website",
+      "difficulty": "medium",
+      "type": "clone-site",
+      "url": "https://wellsfargo-verify.com",
+      "title": "Wells Fargo - Account Verification",
+      "description": "Sophisticated clone of Wells Fargo website",
+      "screenshot": "Professional-looking banking site asking for account verification",
+      "indicators": [
+        "Suspicious subdomain",
+        "URL doesn't match official domain (wellsfargo.com)",
+        "Asks for additional verification",
+        "Unusual security questions",
+        "No official branding consistency"
+      ],
+      "severity": "critical"
+    },
+    {
+      "id": "phishing-website-004",
+      "category": "website",
+      "difficulty": "medium",
+      "type": "fake-payment",
+      "url": "https://apple-store-payment.net",
+      "title": "Complete Your Purchase",
+      "description": "Fake payment page for Apple Store purchase",
+      "screenshot": "Payment form requesting credit card details",
+      "indicators": [
+        "Suspicious domain (.net instead of .com)",
+        "Asks for full credit card number",
+        "No secure payment indicators",
+        "Generic payment form",
+        "Suspicious checkout process"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "phishing-website-005",
+      "category": "website",
+      "difficulty": "hard",
+      "type": "credential-harvesting",
+      "url": "https://office365-security-verify.com",
+      "title": "Microsoft Office 365 - Security Verification",
+      "description": "Sophisticated credential harvesting site",
+      "screenshot": "Professional Office 365 login page clone",
+      "indicators": [
+        "Very convincing design",
+        "Suspicious subdomain",
+        "Asks for credentials to 'verify' account",
+        "URL doesn't match microsoft.com",
+        "No official Microsoft certificate"
+      ],
+      "severity": "critical"
+    },
+    {
+      "id": "phishing-website-006",
+      "category": "website",
+      "difficulty": "expert",
+      "type": "advanced-clone",
+      "url": "https://banking-chase-verify.com",
+      "title": "Chase Online Banking",
+      "description": "Near-perfect clone of Chase banking website",
+      "screenshot": "Professional banking interface asking for login",
+      "indicators": [
+        "Extremely convincing design",
+        "Suspicious verification subdomain",
+        "Minor inconsistencies in branding",
+        "Asks for additional security information",
+        "URL structure doesn't match official site"
+      ],
+      "severity": "critical"
+    },
+    {
+      "id": "phishing-social-001",
+      "category": "social-engineering",
+      "difficulty": "easy",
+      "type": "phone-scam",
+      "scenario": "Phone call from 'Microsoft Support'",
+      "description": "Caller claims your computer has a virus and needs remote access",
+      "script": "Hello, this is Microsoft Technical Support. We've detected a virus on your computer. We need to access your computer remotely to fix it. Please download this software...",
+      "indicators": [
+        "Unsolicited tech support call",
+        "Requests remote access",
+        "Creates false sense of urgency",
+        "Asks for payment information",
+        "Pressure tactics"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "phishing-social-002",
+      "category": "social-engineering",
+      "difficulty": "easy",
+      "type": "prize-call",
+      "scenario": "Phone call claiming you won a prize",
+      "description": "Caller says you won a vacation and need to pay fees",
+      "script": "Congratulations! You've won an all-expenses-paid vacation to the Bahamas! To claim your prize, you just need to pay a small processing fee of $299...",
+      "indicators": [
+        "Unsolicited prize notification",
+        "Asks for payment to claim prize",
+        "Too good to be true",
+        "Urgent deadline",
+        "Pressure to act immediately"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "phishing-social-003",
+      "category": "social-engineering",
+      "difficulty": "medium",
+      "type": "pretexting",
+      "scenario": "Caller pretending to be from your bank",
+      "description": "Caller claims to be from bank security and needs to verify your identity",
+      "script": "This is Wells Fargo Security. We've detected suspicious activity on your account. To verify your identity, can you please provide your account number and Social Security Number?",
+      "indicators": [
+        "Pretends to be from legitimate organization",
+        "Asks for sensitive information",
+        "Creates sense of urgency",
+        "No way to verify caller identity",
+        "Banks never ask for full SSN over phone"
+      ],
+      "severity": "critical"
+    },
+    {
+      "id": "phishing-social-004",
+      "category": "social-engineering",
+      "difficulty": "medium",
+      "type": "vishing",
+      "scenario": "Voicemail from 'IRS' about tax debt",
+      "description": "Voicemail claiming you owe taxes and will be arrested",
+      "script": "This is the Internal Revenue Service. You have an outstanding tax debt. If you do not call us back immediately at this number, a warrant will be issued for your arrest...",
+      "indicators": [
+        "Threats of arrest or legal action",
+        "IRS doesn't call or leave voicemails",
+        "Urgent and threatening language",
+        "Asks to call back immediately",
+        "Demands payment via gift cards or wire transfer"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "phishing-social-005",
+      "category": "social-engineering",
+      "difficulty": "hard",
+      "type": "baiting",
+      "scenario": "USB drive found in parking lot",
+      "description": "Physical device labeled 'Confidential' designed to install malware",
+      "script": "You find a USB drive in the parking lot labeled 'Confidential - Q4 Financials'. Curiosity leads you to plug it into your computer...",
+      "indicators": [
+        "Unsolicited physical device",
+        "Curiosity-inducing label",
+        "Found in public place",
+        "No clear owner",
+        "Potential malware vector"
+      ],
+      "severity": "critical"
+    },
+    {
+      "id": "phishing-social-006",
+      "category": "social-engineering",
+      "difficulty": "hard",
+      "type": "tailgating",
+      "scenario": "Stranger follows you into secure building",
+      "description": "Someone follows you through a secure door without badge",
+      "script": "As you swipe your badge to enter the building, someone behind you says 'Hold the door!' and follows you in without showing their own badge...",
+      "indicators": [
+        "Unauthorized access attempt",
+        "Relies on politeness",
+        "No proper identification",
+        "Bypasses security measures",
+        "Potential insider threat"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "phishing-social-007",
+      "category": "social-engineering",
+      "difficulty": "expert",
+      "type": "whaling",
+      "scenario": "Sophisticated CEO impersonation",
+      "description": "Detailed research-based attack targeting executives",
+      "script": "Email from 'CEO' referencing specific company projects and requesting urgent wire transfer. The email uses correct terminology and appears to come from internal system...",
+      "indicators": [
+        "Targets high-level executives",
+        "Uses specific company knowledge",
+        "Sophisticated spoofing",
+        "Urgent financial request",
+        "Bypasses normal verification"
+      ],
+      "severity": "critical"
+    },
+    {
+      "id": "phishing-attachment-001",
+      "category": "attachment",
+      "difficulty": "easy",
+      "type": "malicious-pdf",
+      "from": "noreply@document-service.com",
+      "subject": "Your Invoice",
+      "description": "PDF file that appears to be an invoice",
+      "filename": "invoice_2024.pdf",
+      "indicators": [
+        "Unsolicited attachment",
+        "Generic sender email",
+        "Suspicious file extension",
+        "From unknown sender",
+        "May contain embedded malware"
+      ],
+      "severity": "medium"
+    },
+    {
+      "id": "phishing-attachment-002",
+      "category": "attachment",
+      "difficulty": "easy",
+      "type": "zip-bomb",
+      "from": "support@file-delivery.com",
+      "subject": "Your Files Are Ready",
+      "description": "ZIP file that expands to enormous size",
+      "filename": "your_files.zip",
+      "indicators": [
+        "Unsolicited ZIP file",
+        "Suspicious sender",
+        "May be a zip bomb",
+        "No context for attachment",
+        "Generic subject line"
+      ],
+      "severity": "medium"
+    },
+    {
+      "id": "phishing-attachment-003",
+      "category": "attachment",
+      "difficulty": "medium",
+      "type": "macro-document",
+      "from": "billing@invoice-service.net",
+      "subject": "Invoice - Please Review",
+      "description": "Word document asking to enable macros",
+      "filename": "INVOICE_2024.docm",
+      "indicators": [
+        "Asks to enable macros",
+        "Macro-enabled file (.docm)",
+        "Unsolicited document",
+        "Generic subject line",
+        "May contain macro malware"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "phishing-attachment-004",
+      "category": "attachment",
+      "difficulty": "medium",
+      "type": "double-extension",
+      "from": "noreply@file-share.com",
+      "subject": "Document for Review",
+      "description": "File with double extension to hide true type",
+      "filename": "document.pdf.exe",
+      "indicators": [
+        "Double file extension (.pdf.exe)",
+        "Attempts to hide executable",
+        "Unsolicited file",
+        "Suspicious sender",
+        "May be malware"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "phishing-attachment-005",
+      "category": "attachment",
+      "difficulty": "hard",
+      "type": "ransomware",
+      "from": "support@document-service.com",
+      "subject": "Your Document is Ready",
+      "description": "Document that installs ransomware when opened",
+      "filename": "important_document.doc",
+      "indicators": [
+        "Unsolicited document",
+        "Generic service name",
+        "May contain ransomware",
+        "Suspicious download link",
+        "Expiration pressure"
+      ],
+      "severity": "critical"
+    },
+    {
+      "id": "phishing-attachment-006",
+      "category": "attachment",
+      "difficulty": "hard",
+      "type": "trojan",
+      "from": "hr@company-jobs.com",
+      "subject": "Job Application - Next Steps",
+      "description": "Executable disguised as job application document",
+      "filename": "application_form.exe",
+      "indicators": [
+        "Executable file (.exe)",
+        "Disguised as document",
+        "Unsolicited from job application",
+        "Suspicious sender domain",
+        "May contain trojan"
+      ],
+      "severity": "critical"
+    },
+    {
+      "id": "phishing-attachment-007",
+      "category": "attachment",
+      "difficulty": "expert",
+      "type": "zero-day-exploit",
+      "from": "partner@business-partners.com",
+      "subject": "Contract Review - Confidential",
+      "description": "Sophisticated document exploiting zero-day vulnerability",
+      "filename": "contract_review.pdf",
+      "indicators": [
+        "Appears legitimate",
+        "From business partner",
+        "May exploit unknown vulnerability",
+        "Professional appearance",
+        "Very difficult to detect"
+      ],
+      "severity": "critical"
+    }
+  ],
+  "legitimateTemplates": [
+    {
+      "id": "legitimate-001",
+      "category": "email",
+      "from": "noreply@paypal.com",
+      "subject": "Receipt for your payment",
+      "body": "You sent a payment of $25.00 USD to John Doe.\n\nPayment Details:\n- Amount: $25.00 USD\n- Transaction ID: 5LK123456789\n- Date: January 15, 2024\n\nThis payment was sent from your PayPal account ending in 1234.\n\nIf you didn't make this payment, please contact us immediately.\n\nPayPal",
+      "indicators": []
+    },
+    {
+      "id": "legitimate-002",
+      "category": "email",
+      "from": "auto-confirm@amazon.com",
+      "subject": "Your Amazon order has shipped",
+      "body": "Hello,\n\nYour order #123-4567890-1234567 has shipped!\n\nEstimated delivery: January 20, 2024\n\nTrack your package: https://www.amazon.com/track\n\nItems in this shipment:\n- Wireless Mouse (Quantity: 1)\n\nThank you for your order!\n\nAmazon.com",
+      "indicators": []
+    },
+    {
+      "id": "legitimate-003",
+      "category": "email",
+      "from": "account-security-noreply@accountprotection.microsoft.com",
+      "subject": "New sign-in to your Microsoft account",
+      "body": "We noticed a new sign-in to your Microsoft account.\n\nSign-in details:\n- Date: January 15, 2024, 2:30 PM\n- Location: New York, NY, United States\n- Device: Windows PC\n\nIf this was you, you can safely ignore this email.\n\nIf this wasn't you, secure your account: https://account.microsoft.com/security\n\nMicrosoft Account Team",
+      "indicators": []
+    },
+    {
+      "id": "legitimate-website-001",
+      "category": "website",
+      "url": "https://www.paypal.com/signin",
+      "title": "PayPal - Sign In",
+      "description": "Official PayPal login page",
+      "indicators": []
+    },
+    {
+      "id": "legitimate-website-002",
+      "category": "website",
+      "url": "https://www.amazon.com",
+      "title": "Amazon.com",
+      "description": "Official Amazon website",
+      "indicators": []
+    }
+  ],
+  "levelConfigurations": {
+    "1-5": {
+      "difficulty": "easy",
+      "categories": ["email"],
+      "phishingTypes": ["urgent-verification", "prize-winner", "password-reset"],
+      "legitimateRatio": 0.4,
+      "itemsPerLevel": 3,
+      "requiredScore": 60
+    },
+    "6-10": {
+      "difficulty": "easy",
+      "categories": ["email", "website"],
+      "phishingTypes": ["urgent-verification", "prize-winner", "fake-login", "prize-claim"],
+      "legitimateRatio": 0.35,
+      "itemsPerLevel": 4,
+      "requiredScore": 65
+    },
+    "11-15": {
+      "difficulty": "medium",
+      "categories": ["email", "website", "social-engineering"],
+      "phishingTypes": ["invoice-scam", "shipping-notification", "clone-site", "phone-scam", "pretexting"],
+      "legitimateRatio": 0.3,
+      "itemsPerLevel": 4,
+      "requiredScore": 70
+    },
+    "16-20": {
+      "difficulty": "medium",
+      "categories": ["email", "website", "attachment"],
+      "phishingTypes": ["tax-refund", "fake-payment", "macro-document", "double-extension"],
+      "legitimateRatio": 0.25,
+      "itemsPerLevel": 5,
+      "requiredScore": 72
+    },
+    "21-25": {
+      "difficulty": "hard",
+      "categories": ["email", "website", "social-engineering", "attachment"],
+      "phishingTypes": ["ceo-fraud", "credential-harvesting", "baiting", "ransomware"],
+      "legitimateRatio": 0.25,
+      "itemsPerLevel": 5,
+      "requiredScore": 75
+    },
+    "26-30": {
+      "difficulty": "hard",
+      "categories": ["email", "website", "social-engineering", "attachment"],
+      "phishingTypes": ["bank-alert", "advanced-clone", "tailgating", "trojan"],
+      "legitimateRatio": 0.2,
+      "itemsPerLevel": 6,
+      "requiredScore": 78
+    },
+    "31-35": {
+      "difficulty": "hard",
+      "categories": ["email", "website", "social-engineering", "attachment"],
+      "phishingTypes": ["spear-phishing", "credential-harvesting", "vishing", "macro-document"],
+      "legitimateRatio": 0.2,
+      "itemsPerLevel": 6,
+      "requiredScore": 80
+    },
+    "36-40": {
+      "difficulty": "hard",
+      "categories": ["email", "website", "social-engineering", "attachment"],
+      "phishingTypes": ["ceo-fraud", "advanced-clone", "pretexting", "ransomware"],
+      "legitimateRatio": 0.15,
+      "itemsPerLevel": 7,
+      "requiredScore": 82
+    },
+    "41-45": {
+      "difficulty": "expert",
+      "categories": ["email", "website", "social-engineering", "attachment"],
+      "phishingTypes": ["spear-phishing", "advanced-clone", "whaling", "zero-day-exploit"],
+      "legitimateRatio": 0.15,
+      "itemsPerLevel": 7,
+      "requiredScore": 85
+    },
+    "46-50": {
+      "difficulty": "expert",
+      "categories": ["email", "website", "social-engineering", "attachment"],
+      "phishingTypes": ["spear-phishing", "advanced-clone", "whaling", "zero-day-exploit", "ransomware"],
+      "legitimateRatio": 0.1,
+      "itemsPerLevel": 8,
+      "requiredScore": 90
+    }
+  }
+}
